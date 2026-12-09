@@ -1,1 +1,22 @@
 .env
+# Imágenes de prueba (pueden ser pesadas)
+imagen_prueba.jpg
+*.png
+
+# Variables de entorno
+.env
+.env.local
+
+# Bases de datos vectoriales
+chroma_db/
+*.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

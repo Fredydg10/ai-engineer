@@ -1,0 +1,19 @@
+NOTAS DEL ROADMAP AI ENGINEER
+
+Semana 1: Fundamentos
+Python es la base. Necesito dominar funciones, listas, dicts y async.
+Las APIs REST usan GET para leer y POST para crear datos.
+JSON es el formato universal, en Python son diccionarios.
+Async es clave para llamar LLMs en paralelo con asyncio.gather.
+
+Semana 2: LLMs y Prompt Engineering
+Los LLMs son transformers decoder-only que generan texto token por token.
+Temperature 0 = determinista, Temperature 1+ = creativo.
+Prompt engineering tiene 4 técnicas: zero-shot, few-shot, CoT y delimitadores.
+JSON mode permite extraer datos estructurados de texto libre.
+
+Semana 3: RAG y Embeddings
+Los embeddings son vectores que representan significado.
+ChromaDB es la base vectorial más fácil para aprender.
+RAG = Retrieval + Augmented + Generation.
+El chunking divide documentos en pedazos con overlap.
