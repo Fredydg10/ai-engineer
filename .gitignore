@@ -1,14 +1,10 @@
-.env
-# Imágenes de prueba (pueden ser pesadas)
-imagen_prueba.jpg
-*.png
-
-# Variables de entorno
+# Variables de entorno (CRÍTICO)
 .env
 .env.local
 
 # Bases de datos vectoriales
 chroma_db/
+chroma_langchain/
 *.db
 
 # VS Code
@@ -20,3 +16,16 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+.venv312
+
+# Archivos multimedia generados (pueden ser pesados)
+audio_prueba.mp3
+audio_prueba.wav
+imagen_prueba.jpg
+voz_generada.wav
+*.mp3
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db
